@@ -27,7 +27,7 @@ export function Preloader() {
     let hideTimer = 0;
 
     const tick = (now: number) => {
-      const p = Math.min((now - start) / duration, 1);
+      const p = Math.max(0, Math.min((now - start) / duration, 1));
       const eased = 1 - Math.pow(1 - p, 2.5);
       setProgress(Math.round(eased * 100));
 
