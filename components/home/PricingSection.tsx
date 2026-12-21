@@ -21,17 +21,14 @@ export function PricingSection() {
   return (
     <section id="pricing" className="relative z-10 px-5 py-24 sm:px-8 lg:py-32">
       <div className="mx-auto max-w-6xl">
-        <div className="mx-auto mb-14 max-w-2xl text-center">
-          <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-[#38BDF8]">
-            04 / Transparent Starting Tiers
-          </p>
+        <div className="mx-auto mb-12 max-w-xl text-center">
           <SplitTextReveal
             as="h2"
-            text="Straightforward Scope. No Hidden Retainers."
+            text="Pricing."
             className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#F5F5F7] sm:text-5xl"
           />
-          <p className="mt-4 text-sm leading-relaxed text-[#9CA3AF] sm:text-base">
-            Starting estimates to help you plan your budget. Final quotes are tailored directly to your features, timeline, and goals.
+          <p className="mt-3 text-sm leading-relaxed text-[#9CA3AF] sm:text-base">
+            Starting estimates tailored to your scope.
           </p>
         </div>
 

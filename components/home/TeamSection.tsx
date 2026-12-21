@@ -11,17 +11,14 @@ export function TeamSection() {
   return (
     <section id="team" className="relative z-10 px-5 py-24 sm:px-8 lg:py-32">
       <div className="mx-auto max-w-6xl">
-        <div className="mx-auto mb-14 max-w-2xl text-center">
-          <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-[#38BDF8]">
-            02 / Equal Partners
-          </p>
+        <div className="mx-auto mb-12 max-w-xl text-center">
           <SplitTextReveal
             as="h2"
-            text="Only Two People Build Your Website."
+            text="Meet the Team."
             className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#F5F5F7] sm:text-5xl"
           />
-          <p className="mt-4 text-sm leading-relaxed text-[#9CA3AF] sm:text-base">
-            You talk directly to both developers writing the code. No account managers, no outsourcing, no split hierarchy—just faster iteration, cohesive execution, and shared accountability from kickoff to launch.
+          <p className="mt-3 text-sm leading-relaxed text-[#9CA3AF] sm:text-base">
+            Direct collaboration from kickoff to launch.
           </p>
         </div>
 

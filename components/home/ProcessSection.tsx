@@ -25,13 +25,10 @@ export function ProcessSection() {
   return (
     <section id="process" className="relative z-10 px-5 py-24 sm:px-8 lg:py-32">
       <div className="mx-auto max-w-6xl">
-        <div className="mb-16 max-w-2xl">
-          <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-[#38BDF8]">
-            03 / How We Work
-          </p>
+        <div className="mb-14 max-w-2xl">
           <SplitTextReveal
             as="h2"
-            text="A Calm, Transparent 4-Step Build Process."
+            text="How We Work."
             className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#F5F5F7] sm:text-5xl"
           />
         </div>

@@ -10,17 +10,17 @@ import { ContactSection } from "@/components/home/ContactSection";
 import { SITE_CONFIG } from "@/data/siteConfig";
 
 export const metadata: Metadata = {
-  title: `${SITE_CONFIG.agencyName} — Websites & Web Apps Built by Two Developers`,
+  title: `${SITE_CONFIG.agencyName} — Crafting Fast Websites & Modern Web Apps`,
   description: SITE_CONFIG.description,
   openGraph: {
     type: "website",
-    title: `${SITE_CONFIG.agencyName} — Two-Developer Web Studio`,
+    title: `${SITE_CONFIG.agencyName} — Web Development Studio`,
     description: SITE_CONFIG.description,
     url: `${SITE_CONFIG.siteUrl}/`,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_CONFIG.agencyName} — Two-Developer Web Studio`,
+    title: `${SITE_CONFIG.agencyName} — Web Development Studio`,
     description: SITE_CONFIG.description,
   },
 };

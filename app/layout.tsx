@@ -41,20 +41,20 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.siteUrl),
   title: {
-    default: `${SITE_CONFIG.agencyName} — Two-Developer Web Studio`,
+    default: `${SITE_CONFIG.agencyName} — Web Development Studio`,
     template: `%s | ${SITE_CONFIG.agencyName}`,
   },
   description: SITE_CONFIG.description,
   openGraph: {
     type: "website",
     siteName: SITE_CONFIG.agencyName,
-    title: `${SITE_CONFIG.agencyName} — Websites & Web Apps Built by Two Developers`,
+    title: `${SITE_CONFIG.agencyName} — Crafting Fast Websites & Modern Web Apps`,
     description: SITE_CONFIG.description,
     url: SITE_CONFIG.siteUrl,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_CONFIG.agencyName} — Two-Developer Web Studio`,
+    title: `${SITE_CONFIG.agencyName} — Web Development Studio`,
     description: SITE_CONFIG.description,
   },
 };

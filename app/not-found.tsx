@@ -6,7 +6,7 @@ export default function NotFound() {
     <section className="relative z-10 flex min-h-[75vh] flex-col items-center justify-center px-5 pt-28 text-center">
       <div className="glass-panel max-w-lg rounded-[2rem] p-8 sm:p-12">
         <p className="font-mono text-xs uppercase tracking-[0.22em] text-[#38BDF8]">
-          404 / Not Found
+          404
         </p>
         <h1 className="mt-3 font-display text-3xl font-semibold tracking-tight text-[#F5F5F7] sm:text-4xl">
           This route drifted past the horizon.

@@ -232,7 +232,7 @@ export function ProjectVisual({ project, className }: ProjectVisualProps) {
           src={project.image}
           alt={`${project.title} preview`}
           onError={() => setImgFailed(true)}
-          className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+          className="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
         />
       ) : (
         <div

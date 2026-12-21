@@ -159,16 +159,13 @@ export function ContactSection() {
           {/* Left direct contact column */}
           <div className="space-y-8 lg:col-span-5">
             <div>
-              <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-[#38BDF8]">
-                06 / Start a Project
-              </p>
               <SplitTextReveal
                 as="h2"
-                text="Let’s Build Something Sharp Together."
+                text="Start a Project."
                 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#F5F5F7] sm:text-5xl"
               />
-              <p className="mt-4 text-sm leading-relaxed text-[#9CA3AF] sm:text-base">
-                Tell us what you are planning. Both co-founders read every message personally and reply with clear next steps—no sales scripts.
+              <p className="mt-3 text-sm leading-relaxed text-[#9CA3AF] sm:text-base">
+                Tell us what you are building. We reply within 24 hours.
               </p>
             </div>
 
@@ -456,7 +453,7 @@ export function ContactSection() {
                       </MagneticButton>
 
                       <p className="text-xs text-[#9CA3AF]">
-                        Direct to both developers · No spam ever
+                        No spam ever
                       </p>
                     </div>
                   </motion.form>

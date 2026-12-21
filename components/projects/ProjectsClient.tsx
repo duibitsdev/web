@@ -50,25 +50,15 @@ export function ProjectsClient() {
           {/* Header */}
           <div className="mb-12 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <div className="max-w-2xl">
-              <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-[#38BDF8]">
-                Studio Archive · Unified Team Work
-              </p>
               <SplitTextReveal
                 as="h1"
                 immediate
                 text="Our Completed Projects"
                 className="font-display text-[clamp(2.35rem,5.4vw,4.35rem)] font-semibold leading-[1.04] tracking-[-0.035em] text-[#F5F5F7]"
               />
-              <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#9CA3AF] sm:text-base">
-                Every website, full-stack platform, interactive 3D build, and tool shipped collectively by Duibits—organized with clear Problem → Solution → Result breakdowns.
+              <p className="mt-3 max-w-lg text-sm leading-relaxed text-[#9CA3AF] sm:text-base">
+                Live websites, full-stack apps, and interactive 3D builds.
               </p>
-            </div>
-
-            <div className="inline-flex items-center gap-2 self-start rounded-full border border-white/10 bg-white/[0.035] px-4 py-2 font-mono text-[11px] text-[#9CA3AF] lg:self-end">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#38BDF8]" />
-              <span>
-                Showing {filteredProjects.length} of {PROJECTS.length} builds
-              </span>
             </div>
           </div>
 
@@ -152,14 +142,11 @@ export function ProjectsClient() {
             className="hairline-shimmer mt-20 flex flex-col items-start justify-between gap-6 rounded-[2rem] border border-white/14 bg-[#0B0E16]/82 p-8 backdrop-blur-2xl sm:p-12 md:flex-row md:items-center"
           >
             <div className="max-w-xl space-y-2.5">
-              <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#38BDF8]">
-                Ready to Launch?
-              </p>
               <h2 className="font-display text-2xl font-semibold tracking-tight text-[#F5F5F7] sm:text-4xl">
                 Want something like this for your brand?
               </h2>
               <p className="text-sm text-[#9CA3AF]">
-                Tell us what you are building and work directly with both co-founders from kickoff to launch.
+                Tell us what you are building and let’s bring it live.
               </p>
             </div>
             <MagneticButton

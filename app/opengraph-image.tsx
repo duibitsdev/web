@@ -35,62 +35,33 @@ export default function OpenGraphImage() {
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
-              width: "48px",
-              height: "48px",
-              borderRadius: "14px",
-              border: "1px solid rgba(255,255,255,0.16)",
-              background: "rgba(255,255,255,0.05)",
+              width: "52px",
+              height: "52px",
+              borderRadius: "12px",
+              background: "#F6F5F0",
             }}
           >
-            <div
-              style={{
-                width: "18px",
-                height: "18px",
-                borderRadius: "999px",
-                border: "3px solid #F5F5F7",
-                marginRight: "-6px",
-              }}
-            />
-            <div
-              style={{
-                width: "18px",
-                height: "18px",
-                borderRadius: "999px",
-                border: "3px solid #38BDF8",
-              }}
-            />
+            <div style={{ width: "16px", height: "32px", background: "#0E1C37", borderTopLeftRadius: "4px", borderBottomLeftRadius: "4px" }} />
+            <div style={{ width: "16px", height: "32px", background: "#028B81", borderTopRightRadius: "16px", borderBottomRightRadius: "16px" }} />
           </div>
-          <span style={{ fontSize: 30, fontWeight: 700, letterSpacing: "-0.02em" }}>
+          <span style={{ fontSize: 32, fontWeight: 700, letterSpacing: "-0.02em" }}>
             Duibits
-          </span>
-          <span
-            style={{
-              marginLeft: "auto",
-              fontSize: 18,
-              color: "#38BDF8",
-              border: "1px solid rgba(56,189,248,0.35)",
-              borderRadius: "999px",
-              padding: "8px 18px",
-              background: "rgba(56,189,248,0.08)",
-            }}
-          >
-            2-Developer Web Studio
           </span>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: "20px", maxWidth: "900px" }}>
           <div
             style={{
-              fontSize: 66,
+              fontSize: 68,
               fontWeight: 700,
               lineHeight: 1.04,
               letterSpacing: "-0.04em",
             }}
           >
-            Websites & Web Apps Built by Two Developers. Zero Middlemen.
+            Crafting Fast Websites & Modern Web Apps.
           </div>
           <div style={{ fontSize: 26, color: "#9CA3AF", lineHeight: 1.4 }}>
-            Full-stack platforms, fast business websites, and interactive 3D web experiences shipped directly from idea to production.
+            Full-stack platforms, fast websites, and interactive 3D experiences.
           </div>
         </div>
 

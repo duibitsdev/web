@@ -11,19 +11,16 @@ export function SocialProofSection() {
   return (
     <section id="proof" className="relative z-10 px-5 py-20 sm:px-8 lg:py-28">
       <div className="mx-auto max-w-6xl">
-        <div className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div className="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div>
-            <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-[#38BDF8]">
-              05 / Proof & Trust
-            </p>
             <SplitTextReveal
               as="h2"
-              text="Built on Craft, Credentials & Direct Ownership."
+              text="In Numbers."
               className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#F5F5F7] sm:text-4xl"
             />
           </div>
-          <p className="max-w-sm text-xs leading-relaxed text-[#9CA3AF]">
-            Collective credentials across IBM, Meta, AWS & Harvard CS50—plus sample testimonial slots ready to swap in verified client quotes.
+          <p className="max-w-xs text-xs leading-relaxed text-[#9CA3AF]">
+            Credentials across IBM, Meta, AWS & Harvard CS50.
           </p>
         </div>
 

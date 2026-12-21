@@ -15,21 +15,20 @@ export function BrandMark({ className, size = 28 }: BrandMarkProps) {
       viewBox="0 0 64 64"
       fill="none"
       aria-hidden="true"
-      className={cn("shrink-0 transition-transform duration-500 group-hover:rotate-12", className)}
+      className={cn(
+        "shrink-0 rounded-[22%] shadow-[0_2px_10px_rgba(0,0,0,0.45)] ring-1 ring-white/15 transition-transform duration-300 group-hover:scale-105",
+        className
+      )}
     >
-      <rect
-        x="2"
-        y="2"
-        width="60"
-        height="60"
-        rx="16"
-        fill="rgba(255,255,255,0.04)"
-        stroke="rgba(255,255,255,0.14)"
-        strokeWidth="2"
+      <rect width="64" height="64" rx="14" fill="#F6F5F0" />
+      <path
+        d="M18 13 H32 V51 H18 A4 4 0 0 1 14 47 V17 A4 4 0 0 1 18 13 Z"
+        fill="#0E1C37"
       />
-      <circle cx="24" cy="32" r="10.5" stroke="#F5F5F7" strokeWidth="3.2" />
-      <circle cx="40" cy="32" r="10.5" stroke="#38BDF8" strokeWidth="3.2" />
-      <circle cx="32" cy="32" r="2.7" fill="#38BDF8" />
+      <path
+        d="M32 13 C44.5 13 50 20.5 50 32 C50 43.5 44.5 51 32 51 Z"
+        fill="#028B81"
+      />
     </svg>
   );
 }

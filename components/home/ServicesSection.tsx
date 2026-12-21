@@ -24,19 +24,16 @@ export function ServicesSection() {
   return (
     <section id="services" className="relative z-10 px-5 py-24 sm:px-8 lg:py-32">
       <div className="mx-auto max-w-6xl">
-        <div className="mb-14 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div className="max-w-2xl">
-            <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-[#38BDF8]">
-              01 / What We Build
-            </p>
             <SplitTextReveal
               as="h2"
-              text="Engineered for Business Outcomes, Not Just Looks."
+              text="What We Build."
               className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#F5F5F7] sm:text-5xl"
             />
           </div>
-          <p className="max-w-sm text-sm leading-relaxed text-[#9CA3AF]">
-            Every service is delivered end-to-end by both co-founders—combining clean architecture, responsive UI/UX, and measurable speed.
+          <p className="max-w-xs text-sm leading-relaxed text-[#9CA3AF]">
+            Clean code, sharp UI, and fast performance on every build.
           </p>
         </div>
 

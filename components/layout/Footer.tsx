@@ -37,7 +37,7 @@ export function Footer() {
                 </span>
               </Link>
               <p className="max-w-sm text-sm leading-relaxed text-[#9CA3AF]">
-                Two equal co-founders designing and engineering fast business websites, full-stack web apps, and interactive 3D experiences—directly from idea to production.
+                Fast websites, full-stack web apps, and interactive 3D experiences.
               </p>
               <p className="font-mono text-xs text-[#9CA3AF]">
                 {SITE_CONFIG.email} · {SITE_CONFIG.timezone}
@@ -96,7 +96,7 @@ export function Footer() {
 
           <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-[#9CA3AF] sm:flex-row sm:items-center">
             <p>
-              © {new Date().getFullYear()} {SITE_CONFIG.agencyName}. Built by two developers, zero middlemen.
+              © {new Date().getFullYear()} {SITE_CONFIG.agencyName}. All rights reserved.
             </p>
             <div className="flex items-center gap-5">
               <button

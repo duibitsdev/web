@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { MagneticButton } from "@/components/ui/MagneticButton";
 import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
 import { ProjectVisual } from "@/components/ui/ProjectVisual";
@@ -38,17 +38,12 @@ export function ProjectsGateway() {
           <div className="relative z-10 grid items-center gap-10 lg:grid-cols-12">
             {/* Left Portal CTA Copy */}
             <div className="space-y-6 lg:col-span-6">
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#38BDF8]/30 bg-[#38BDF8]/10 px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.14em] text-[#38BDF8]">
-                <Sparkles className="h-3.5 w-3.5" />
-                Featured Work Portal
-              </div>
-
               <h2 className="font-display text-3xl font-semibold leading-[1.06] tracking-[-0.03em] text-[#F5F5F7] sm:text-5xl">
-                Explore Our Live Platforms, 3D Labs & Tools.
+                Selected Work.
               </h2>
 
-              <p className="max-w-lg text-sm leading-relaxed text-[#9CA3AF] sm:text-base">
-                Rather than cluttering the homepage, our full portfolio lives in a dedicated interactive archive—complete with category filters, 3D tilt cards, and Problem → Solution → Result case studies.
+              <p className="max-w-md text-sm leading-relaxed text-[#9CA3AF] sm:text-base">
+                Browse our live platforms, 3D experiments, and web tools.
               </p>
 
               {/* Inline compact counters */}
@@ -124,14 +119,9 @@ export function ProjectsGateway() {
                   className="group mx-auto w-full max-w-[78%] text-left transition-transform duration-300 hover:scale-[1.02]"
                 >
                   <ProjectVisual project={gatewayTeasers[2]} />
-                  <div className="mt-2 flex items-center justify-between">
-                    <p className="truncate font-display text-xs font-medium text-[#D1D5DB]">
-                      {gatewayTeasers[2].title}
-                    </p>
-                    <span className="font-mono text-[10px] text-[#38BDF8]">
-                      OPEN ARCHIVE →
-                    </span>
-                  </div>
+                  <p className="mt-2 truncate font-display text-xs font-medium text-[#D1D5DB]">
+                    {gatewayTeasers[2].title}
+                  </p>
                 </motion.button>
               )}
             </div>

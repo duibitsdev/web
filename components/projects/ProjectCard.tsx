@@ -35,32 +35,14 @@ export function ProjectCard({ project, onOpenDetails }: ProjectCardProps) {
             </span>
           </div>
 
-          {/* Title & Problem -> Solution -> Result concise summary */}
-          <div className="space-y-2.5">
+          {/* Title & concise summary */}
+          <div className="space-y-2">
             <h3 className="font-display text-xl font-semibold tracking-tight text-[#F5F5F7]">
               {project.title}
             </h3>
-
-            <div className="space-y-1.5 text-xs leading-relaxed text-[#9CA3AF]">
-              <p>
-                <span className="font-mono text-[10px] uppercase tracking-wider text-[#D1D5DB]">
-                  Problem:{" "}
-                </span>
-                {project.problem}
-              </p>
-              <p>
-                <span className="font-mono text-[10px] uppercase tracking-wider text-[#D1D5DB]">
-                  Solution:{" "}
-                </span>
-                {project.solution}
-              </p>
-              <p>
-                <span className="font-mono text-[10px] uppercase tracking-wider text-[#38BDF8]">
-                  Result:{" "}
-                </span>
-                {project.result}
-              </p>
-            </div>
+            <p className="text-xs leading-relaxed text-[#9CA3AF]">
+              {project.tagline}
+            </p>
           </div>
         </div>
 

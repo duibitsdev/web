@@ -61,9 +61,9 @@ export const SITE_CONFIG = {
   // ---- Swap Agency Identity Here ----
   agencyName: "Duibits",
   agencyWordmark: "duibits",
-  tagline: "Websites & Web Apps Built by Two Developers. Zero Middlemen.",
+  tagline: "Crafting Fast Websites & Modern Web Apps.",
   description:
-    "Duibits is a two-person web development studio building fast business websites, full-stack web applications, and interactive 3D web experiences directly with both founders.",
+    "Duibits is a web development studio building fast websites, full-stack applications, and interactive 3D experiences.",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://duibits.vercel.app",
 
   // ---- Swap Contact Details Here ----
@@ -74,9 +74,9 @@ export const SITE_CONFIG = {
   timezone: "UTC+6 · Working with clients globally",
 
   // ---- Shared Hero Content ----
-  eyebrow: "2-Developer Web Studio • Direct From Idea to Production",
+  eyebrow: "",
   heroSubheadline:
-    "We design, engineer, and launch fast websites, full-stack platforms, and interactive 3D experiences together—no account managers, no hand-offs, just the two people building your product.",
+    "Fast websites, full-stack apps, and interactive 3D experiences — designed and shipped for modern brands.",
 
   // ---- Equal Co-Founders (Strictly identical title, structure & weight) ----
   developers: [
@@ -84,7 +84,7 @@ export const SITE_CONFIG = {
       id: "sami",
       name: "Md Samin Yasir Sami",
       title: "Co-Founder & Full-Stack Developer",
-      bio: "Designs and ships fast web storefronts, full-stack platforms, and interactive interfaces end-to-end with a focus on clarity, performance, and reliability.",
+      bio: "Builds fast storefronts, full-stack apps, and clean interactive interfaces end-to-end.",
       portfolioUrl: "https://mdsaminyasirsami.vercel.app/",
       initials: "MS",
     },
@@ -92,7 +92,7 @@ export const SITE_CONFIG = {
       id: "rayeed",
       name: "Rayeed Ashrafee",
       title: "Co-Founder & Full-Stack Developer",
-      bio: "Builds clean, responsive web applications, real-time interactive visuals, and scalable full-stack systems engineered for speed and long-term maintainability.",
+      bio: "Builds responsive web apps, real-time visuals, and scalable full-stack systems.",
       portfolioUrl: "https://rayeed-ashrafee.vercel.app/",
       initials: "RA",
     },
@@ -139,35 +139,35 @@ export const SITE_CONFIG = {
       number: "01",
       title: "Custom Business Websites",
       description:
-        "Fast, mobile-first, SEO-ready websites crafted around your brand story and engineered to turn first-time visitors into qualified client inquiries.",
-      outcome: "Conversion-focused & lightning fast",
+        "Mobile-first, SEO-ready websites built to convert visitors into leads.",
+      outcome: "Fast & conversion-focused",
       icon: "globe",
     },
     {
       id: "fullstack",
       number: "02",
-      title: "Full-Stack Web Applications",
+      title: "Full-Stack Web Apps",
       description:
-        "Authentication, databases, admin dashboards, booking systems, event portals, and custom marketplaces architected and shipped end-to-end.",
-      outcome: "Production-ready from database to UI",
+        "Auth, databases, dashboards, bookings, and marketplaces shipped end-to-end.",
+      outcome: "Database to UI",
       icon: "layers",
     },
     {
       id: "interactive-3d",
       number: "03",
-      title: "Interactive & 3D Web Experiences",
+      title: "Interactive & 3D Web",
       description:
-        "Custom Three.js worlds, GLSL shader visuals, WebRTC tools, and fluid scroll-linked choreography that make your brand unforgettable.",
-      outcome: "60fps craft across desktop & mobile",
+        "Three.js, GLSL shaders, and fluid scroll motion that stand out.",
+      outcome: "Smooth 60fps craft",
       icon: "orbit",
     },
     {
       id: "optimization",
       number: "04",
-      title: "Redesigns, Speed & Optimization",
+      title: "Redesigns & Speed",
       description:
-        "Modernizing slow or dated websites into clean, accessible, secure, and high-scoring experiences with measurable Core Web Vitals gains.",
-      outcome: "Cleaner architecture & faster loads",
+        "Turning slow, outdated sites into crisp, modern experiences.",
+      outcome: "Stronger Core Web Vitals",
       icon: "gauge",
     },
   ] as ServiceItem[],
@@ -176,31 +176,31 @@ export const SITE_CONFIG = {
   processSteps: [
     {
       number: "01",
-      title: "Discovery & Scope",
+      title: "Discovery",
       description:
-        "We sit down with you to clarify goals, target users, required features, timeline, and a transparent project plan—directly with both developers.",
-      deliverable: "Clear scope, milestone schedule & quote",
+        "Goals, scope, timeline, and a clear plan.",
+      deliverable: "Scope & quote",
     },
     {
       number: "02",
-      title: "Design & Architecture",
+      title: "Design",
       description:
-        "We map wireframes, establish a cohesive visual direction, design responsive layouts, and blueprint the full-stack technical foundation.",
-      deliverable: "Interactive layout direction & system spec",
+        "Layouts, visual direction, and technical blueprint.",
+      deliverable: "UI & architecture",
     },
     {
       number: "03",
-      title: "Collaborative Development",
+      title: "Build",
       description:
-        "Both co-founders build together directly against shared standards, sending live Vercel preview links at every milestone for fast feedback.",
-      deliverable: "Live preview URLs & continuous iteration",
+        "Live preview links as your site comes together.",
+      deliverable: "Preview builds",
     },
     {
       number: "04",
-      title: "Launch & Handover",
+      title: "Launch",
       description:
-        "Final speed and accessibility audits, SEO & Open Graph setup, production deployment, documentation, and dedicated post-launch support.",
-      deliverable: "Production launch, source access & support",
+        "Speed audit, SEO setup, deployment, and handover.",
+      deliverable: "Live deployment",
     },
   ] as ProcessStep[],
 
@@ -208,56 +208,50 @@ export const SITE_CONFIG = {
   pricingTiers: [
     {
       id: "landing",
-      name: "Landing / Business Site",
+      name: "Business Site",
       price: "$450",
       priceSuffix: "starting at",
-      description:
-        "Ideal for startups, creators, and growing businesses that need a fast, high-converting web presence.",
+      description: "Fast, responsive site built to convert.",
       projectTypeValue: "Business Website",
       featured: false,
-      ctaLabel: "Choose Business Site",
+      ctaLabel: "Start Business Site",
       features: [
-        "Custom responsive UI/UX across all screen sizes",
-        "Fast turnaround with live preview links",
-        "Technical SEO, Open Graph & analytics ready",
-        "Validated contact form with direct email routing",
-        "Vercel deployment & post-launch handover",
+        "Responsive custom design",
+        "SEO & Open Graph ready",
+        "Contact form integration",
+        "Vercel launch & handover",
       ],
     },
     {
       id: "fullstack",
-      name: "Full-Stack Web App",
+      name: "Full-Stack App",
       price: "$1,400",
       priceSuffix: "starting at",
-      description:
-        "End-to-end web products with user auth, relational databases, dashboards, and custom business logic.",
+      description: "Custom frontend, backend, auth, and database.",
       projectTypeValue: "Full-Stack Web App",
       featured: true,
-      ctaLabel: "Choose Full-Stack App",
+      ctaLabel: "Start Full-Stack App",
       features: [
-        "Custom frontend + backend & Supabase/PostgreSQL",
-        "Authentication, roles, & protected routes",
-        "Admin dashboard, bookings, or marketplace flows",
-        "Clean TypeScript architecture built for scale",
-        "Security review, performance tuning & launch support",
+        "Supabase / PostgreSQL backend",
+        "Auth & protected dashboards",
+        "Bookings, forms & marketplaces",
+        "Performance tuning & support",
       ],
     },
     {
       id: "custom-3d",
-      name: "Custom / Interactive 3D",
+      name: "Interactive 3D",
       price: "$2,500",
       priceSuffix: "starting at",
-      description:
-        "Flagship agency launches, WebGL product experiences, shader visuals, and bespoke multi-system builds.",
+      description: "WebGL visuals, custom motion, and flagship builds.",
       projectTypeValue: "Interactive / 3D Site",
       featured: false,
       ctaLabel: "Request Custom Quote",
       features: [
-        "Custom Three.js / WebGL scenes & GLSL shaders",
-        "Scroll-driven GSAP camera & motion choreography",
-        "Fallback rendering & reduced-motion accessibility",
-        "Complex API, realtime, or WebRTC integrations",
-        "Dedicated direct collaboration from kickoff to launch",
+        "Three.js & GLSL shaders",
+        "Scroll-linked choreography",
+        "Realtime & WebRTC support",
+        "Fallback & mobile tuning",
       ],
     },
   ] as PricingTier[],
@@ -265,28 +259,28 @@ export const SITE_CONFIG = {
   // ---- Social Proof Metrics ----
   trustMetrics: [
     {
-      value: 2,
-      suffix: "",
-      label: "Founders on Every Build",
-      detail: "Direct engineering access with zero account-manager layers.",
-    },
-    {
       value: 9,
       suffix: "+",
-      label: "Shipped Team Builds",
-      detail: "Marketplaces, event portals, storefronts, 3D labs & web tools.",
+      label: "Shipped Builds",
+      detail: "Marketplaces, portals, storefronts & 3D labs.",
     },
     {
       value: 7,
       suffix: "+",
-      label: "Verified Certifications",
-      detail: "Collective credentials spanning IBM, Meta, AWS & Harvard CS50.",
+      label: "Certifications",
+      detail: "IBM, Meta, AWS & Harvard CS50.",
+    },
+    {
+      value: 6,
+      suffix: "",
+      label: "Live Demos",
+      detail: "Production apps running right now.",
     },
     {
       value: 24,
       suffix: "h",
-      label: "Response Guarantee",
-      detail: "Clear async updates and fast milestone feedback worldwide.",
+      label: "Reply Time",
+      detail: "Clear updates across timezones.",
     },
   ] as TrustMetric[],
 
@@ -295,28 +289,28 @@ export const SITE_CONFIG = {
     {
       id: "t1",
       quote:
-        "Working directly with both developers completely changed the pace. Feedback turned into live preview updates the same day instead of disappearing into a ticket queue.",
+        "Fast communication and live previews the same day. Couldn't ask for a smoother build.",
       author: "Placeholder Client Name",
       role: "Founder, SaaS Startup",
-      project: "Full-Stack Web Platform",
+      project: "Full-Stack Platform",
       isPlaceholder: true,
     },
     {
       id: "t2",
       quote:
-        "They balanced striking motion and clean engineering effortlessly. Our new site loads fast on mobile and immediately elevated how prospective partners view our brand.",
+        "Sharp visuals, super fast on mobile, and immediately leveled up our launch.",
       author: "Placeholder Client Name",
       role: "Organizer, Tech Event",
-      project: "Event Portal & Registration",
+      project: "Event Portal",
       isPlaceholder: true,
     },
     {
       id: "t3",
       quote:
-        "Transparent scope from day one, thoughtful architecture decisions, and zero surprises at launch. It felt like having a dedicated founding engineering duo on our team.",
+        "Clear scope, clean code, and zero surprises on launch day.",
       author: "Placeholder Client Name",
       role: "Director, E-Commerce Brand",
-      project: "Custom Storefront Redesign",
+      project: "Storefront Redesign",
       isPlaceholder: true,
     },
   ] as Testimonial[],

@@ -60,7 +60,7 @@ export const PROJECTS: ProjectItem[] = [
       "Live production marketplace streamlining service discovery and client-to-professional communication in one cohesive interface.",
     techStack: ["React", "TanStack Start", "Supabase", "TypeScript", "Tailwind CSS"],
     liveUrl: "https://iterantic.com",
-    image: "",
+    image: "/projects/iterantic.jpg",
     accentVariant: "marketplace",
     highlights: [
       "Category browsing with transparent service pricing",
@@ -91,7 +91,7 @@ export const PROJECTS: ProjectItem[] = [
       "Fluid GSAP-driven orbital camera choreography",
       "Optimized GPU rendering for responsive laptop playback",
     ],
-    featuredInGateway: true,
+    featuredInGateway: false,
   },
   {
     id: "nexus-club-ops",
@@ -107,7 +107,7 @@ export const PROJECTS: ProjectItem[] = [
       "Replaced fragmented event spreadsheets with a live, unified command center from registration to venue check-in.",
     techStack: ["React", "Next.js", "TypeScript", "Supabase", "QR Scanner"],
     liveUrl: "https://nexus-club-ops.vercel.app/",
-    image: "",
+    image: "/projects/nexus-club-ops.jpg",
     accentVariant: "clubops",
     highlights: [
       "Custom registration Form Studio for dynamic event fields",
@@ -175,7 +175,7 @@ export const PROJECTS: ProjectItem[] = [
       "Turned chaotic social threads into a calm, searchable emergency network built for rapid mobile access.",
     techStack: ["React", "Next.js", "TypeScript", "Supabase", "Maps"],
     liveUrl: "https://blood-donation-jet.vercel.app/",
-    image: "",
+    image: "/projects/lifeline.jpg",
     accentVariant: "lifeline",
     highlights: [
       "Urgent blood request feed filtered by blood group & area",
@@ -198,7 +198,7 @@ export const PROJECTS: ProjectItem[] = [
       "Delivered a distinctive live identity built to handle student and sponsor traffic reliably on mobile and desktop.",
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
     liveUrl: "https://scpscntc.com",
-    image: "",
+    image: "/projects/scpsc-ntc.jpg",
     accentVariant: "carnival",
     highlights: [
       "Custom pixel-tech visual language crafted from scratch",
@@ -221,7 +221,7 @@ export const PROJECTS: ProjectItem[] = [
       "Streamlined component discovery and end-to-end build planning into a fast, modern shopping experience.",
     techStack: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
     liveUrl: "https://findit.works",
-    image: "",
+    image: "/projects/ex-beez.jpg",
     accentVariant: "pcbuilder",
     highlights: [
       "Dedicated step-by-step PC Builder configuration flow",
@@ -229,6 +229,7 @@ export const PROJECTS: ProjectItem[] = [
       "Multi-currency pricing toggle and live order tracking",
       "Clean, dark-accented hardware storefront UI",
     ],
+    featuredInGateway: true,
   },
   {
     id: "solex-ladies-shoes",
@@ -244,7 +245,7 @@ export const PROJECTS: ProjectItem[] = [
       "Crisp, distraction-free retail presentation optimized for fast browsing and confident checkout readiness.",
     techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     liveUrl: "https://duibitsdev-solex.vercel.app/",
-    image: "",
+    image: "/projects/solex.jpg",
     accentVariant: "footwear",
     highlights: [
       "Editorial campaign hero with announcement bar & quick menu",
