@@ -1,0 +1,265 @@
+@import "tailwindcss";
+
+:root {
+  --bg-void: #000000;
+  --bg: #000000;
+  --surface: #10130d;
+  --surface-2: #23281a;
+  --ink: #f4f2ec;
+  --muted: #8b8773;
+  --muted-olive: #615e42;
+  --highlight: #9a835b;
+  --border: #3b442f;
+  --hairline: #3b442f;
+  --border-strong: #615e42;
+  --accent: #b81d0c;
+  --accent-deep: #741e0f;
+  --accent-ink: #f4f2ec;
+  --glass: rgba(0, 0, 0, 0.72);
+  --scanline: rgba(255, 255, 255, 0.032);
+}
+
+html[data-polarity="inverted"] {
+  --bg-void: #f4f2ec;
+  --bg: #f4f2ec;
+  --surface: #e8e3d6;
+  --surface-2: #d8d2c2;
+  --ink: #000000;
+  --muted: #4a4837;
+  --muted-olive: #615e42;
+  --highlight: #741e0f;
+  --border: #3b442f;
+  --hairline: #3b442f;
+  --border-strong: #000000;
+  --accent: #b81d0c;
+  --accent-deep: #741e0f;
+  --accent-ink: #f4f2ec;
+  --glass: rgba(244, 242, 236, 0.8);
+  --scanline: rgba(0, 0, 0, 0.028);
+}
+
+@theme inline {
+  --color-void: var(--bg-void);
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-olive: var(--muted-olive);
+  --color-highlight: var(--highlight);
+  --color-border-hairline: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-deep: var(--accent-deep);
+  --color-accent-ink: var(--accent-ink);
+  --font-condensed: var(--font-condensed), "Arial Narrow", Impact, sans-serif;
+  --font-display: var(--font-condensed), "Arial Narrow", Impact, sans-serif;
+  --font-sans: var(--font-mono), ui-monospace, monospace;
+  --font-mono: var(--font-mono), ui-monospace, monospace;
+  --font-vintage: var(--font-vintage), "Courier New", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg-void);
+  color: var(--ink);
+  scroll-behavior: auto;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-void);
+  color: var(--ink);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  overflow-x: clip;
+  transition: background-color 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-polarity-surface] {
+  transition: background-color 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+::selection {
+  background-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.font-condensed {
+  font-family: var(--font-condensed), "Arial Narrow", Impact, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-display {
+  font-family: var(--font-condensed), "Arial Narrow", Impact, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-mono {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+.font-vintage {
+  font-family: var(--font-vintage), "Courier New", monospace;
+}
+
+/* Global subtle vintage CRT / film-grain overlay */
+.crt-global-overlay {
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 2px,
+      var(--scanline) 2px,
+      var(--scanline) 3px
+    ),
+    radial-gradient(
+      ellipse at 50% 108%,
+      rgba(184, 29, 12, 0.14) 0%,
+      rgba(116, 30, 15, 0.05) 28%,
+      transparent 58%
+    );
+}
+
+.crt-grain {
+  opacity: 0.055;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-size: 160px 160px;
+}
+
+/* Hairline crimson grid for portraits & Snake */
+.bg-grid-crimson {
+  background-image:
+    linear-gradient(to right, rgba(116, 30, 15, 0.24) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(116, 30, 15, 0.24) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.bg-grid-snake {
+  background-image:
+    linear-gradient(to right, rgba(35, 40, 26, 0.65) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(35, 40, 26, 0.65) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Scanline overlay for retro panels */
+.scanline-overlay {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 2px,
+    rgba(0, 0, 0, 0.28) 2px,
+    rgba(0, 0, 0, 0.28) 4px
+  );
+}
+
+/* Pixelated retro canvas helper */
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Marquee */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee-monument {
+  animation: marquee-scroll 24s linear infinite;
+}
+
+.group:hover .pause-on-hover {
+  animation-play-state: paused;
+}
+
+/* Biometric laser scanline sweep */
+@keyframes scan-sweep-loop {
+  0% {
+    transform: translateY(-20%);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(520%);
+    opacity: 0.35;
+  }
+}
+
+.animate-scan-laser {
+  animation: scan-sweep-loop 3.6s linear infinite;
+}
+
+/* Blinking terminal block cursor */
+@keyframes cursor-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.animate-cursor-blink {
+  animation: cursor-blink 1s steps(1, end) infinite;
+}
+
+/* Giant watermark display */
+.section-watermark {
+  font-family: var(--font-condensed), Impact, sans-serif;
+  line-height: 0.78;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: #171a12;
+  user-select: none;
+  pointer-events: none;
+}
+
+html[data-polarity="inverted"] .section-watermark {
+  color: #dfd9c8;
+}
+
+/* Tactile button press */
+.tactile-btn {
+  transition: transform 110ms ease, background-color 160ms ease, color 160ms ease,
+    border-color 160ms ease;
+}
+
+.tactile-btn:active {
+  transform: translateY(1px);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-void);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-monument,
+  .animate-scan-laser,
+  .animate-cursor-blink {
+    animation: none !important;
+  }
+}
